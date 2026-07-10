@@ -1,7 +1,7 @@
 # 🌍 Hope Rise - Modern Nonprofit & Charity Website
 
 <p align="center">
-  <img src="./images/home.png](https://github.com/abid1475/Hope-Rise/blob/main/1.png" alt="Hope Rise Banner" width="100%">
+  <img src="[./images/home.png](https://github.com/abid1475/Hope-Rise/blob/main/1.png](https://github.com/abid1475/Hope-Rise/blob/main/4.png)" alt="Hope Rise Banner" width="100%">
 </p>
 
 <p align="center">
